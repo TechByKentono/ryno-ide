@@ -5,7 +5,7 @@
 ### **Editor de código nativo escrito en Rust — Arranque instantáneo, mínimo consumo de memoria y flujo de trabajo completo sin Electron ni WebView.**
 
 ![Rust](https://img.shields.io/badge/Rust-2024%20Edition-orange?style=for-the-badge&logo=rust&logoColor=white)
-![Version](https://img.shields.io/badge/Versi%C3%B3n-0.9.3-89b4fa?style=for-the-badge)
+![Version](https://img.shields.io/badge/Versi%C3%B3n-0.9.4-89b4fa?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Windows-Native%20App-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Zero Electron](https://img.shields.io/badge/Zero%20Electron-100%25%20Nativo-a6e3a1?style=for-the-badge)
 
